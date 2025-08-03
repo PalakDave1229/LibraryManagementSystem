@@ -20,7 +20,9 @@ import com.knf.dev.librarymanagementsystem.service.BookService;
 
 @SpringBootApplication
 public class Application {
-
+	
+	//Admin Login User Id: admin@admin.in & Password: Temp123
+	
 	@Autowired
 	private BCryptPasswordEncoder passwordEncoder;
 
